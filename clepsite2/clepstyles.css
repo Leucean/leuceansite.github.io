@@ -1,0 +1,45 @@
+body {
+    background-image: url("/media/bg/keris.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+[data-bs-theme="dark"] {
+    --bs-body-font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", "Comic Neue", cursive, sans-serif;
+}
+.ref-card {
+    --ref-bg: #aa8264;
+    --ref-header-bg: rgb(140, 100, 70);
+    --ref-text: #111;
+    --ref-link: #00008b;
+    background-color: var(--ref-bg);
+    color: var(--ref-text);
+}
+
+.ref-card .accordion-item {
+    background-color: var(--ref-bg);
+    color: var(--ref-text);
+    border-color: rgba(0, 0, 0, 0.25);
+}
+
+.ref-card .accordion-button {
+    background-color: var(--ref-header-bg);
+    color: var(--ref-text);
+    font-weight: 700;
+    box-shadow: none;
+}
+
+.ref-card .accordion-button:not(.collapsed) {
+    background-color: var(--ref-header-bg);
+    color: var(--ref-text);
+}
+
+.ref-card .accordion-button::after {
+    filter: brightness(0);
+}
+
+.ref-card a {
+    color: var(--ref-link);
+}
