@@ -24,7 +24,7 @@
 
                     <!-- Page Header -->
                     <div
-                        class="clepcolour border border-black rounded text-center p-3 p-md-4 mb-3 shadow"
+                        class="clepcolour border border-black rounded text-center p-3 p-md-4 mb-3 shadow-sm"
                         id="headerdate">
                         <nav aria-label="breadcrumb" class="d-flex justify-content-center mb-2">
                             <ol class="breadcrumb mb-0">
@@ -43,15 +43,12 @@
                     </div>
 
                     <!-- Main Card Container -->
-                    <div class="border border-black p-3 shadow-sm rounded clepcolour">
+                    <div class="">
                         <!-- Two-Tab Navigation -->
-                        <ul
-                            class="nav nav-tabs justify-content-center border-black mb-3"
-                            id="galleryTabs"
-                            role="tablist">
+                        <ul class="nav nav-tabs justify-content-center" id="galleryTabs" role="tablist">
                             <li class="nav-item" role="presentation">
                                 <button
-                                    class="nav-link active clepcolsec border-black fw-bold"
+                                    class="nav-link active clepcolour border-black fw-bold"
                                     id="about-tab"
                                     data-bs-toggle="tab"
                                     data-bs-target="#about-pane"
@@ -64,7 +61,7 @@
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button
-                                    class="nav-link clepcolsec border-black fw-bold"
+                                    class="nav-link clepcolour border-black fw-bold"
                                     id="con-tab"
                                     data-bs-toggle="tab"
                                     data-bs-target="#con-pane"
@@ -75,6 +72,7 @@
                                     Convention Guide
                                 </button>
                             </li>
+                        </ul>
                         <!-- Tab Panes -->
                         <div class="tab-content" id="aboutTabContent">
                             <!-- About Me Tab (Introduction + Hobbies) -->
@@ -84,8 +82,7 @@
                                 role="tabpanel"
                                 aria-labelledby="about-tab"
                                 tabindex="0">
-                                <div class="clepcolsec border border-black p-3 rounded">
-                                
+                                <div class="clepcolour border border-black p-3 rounded shadow-sm">
                                     <p class="pt-2">
                                         Heya! I'm <strong>Leucean</strong> (<em>Ly tʃe ən</em>), a
                                         <strong>Clouded Leopard</strong>!
@@ -97,7 +94,7 @@
                                     </p>
                                     <div class="row justify-content-center my-4">
                                         <div class="col-10 col-sm-7">
-                                            <div class="card clepcolter border border-black shadow-sm">
+                                            <div class="card clepcolsec border border-black shadow-sm">
                                                 <img
                                                     loading="lazy"
                                                     class="card-img-top w-100 p-3"
@@ -152,7 +149,7 @@
 
                                     <div class="row justify-content-center my-4">
                                         <div class="col-10 col-sm-7">
-                                            <div class="card clepcolter border border-black shadow-sm">
+                                            <div class="card clepcolsec border border-black shadow-sm">
                                                 <img
                                                     loading="lazy"
                                                     class="card-img-top w-100 p-3"
@@ -174,12 +171,12 @@
                                 role="tabpanel"
                                 aria-labelledby="con-tab"
                                 tabindex="0">
-                                <div class="clepcolsec border border-black p-3 rounded">
+                                <div class="clepcolour border border-black p-3 rounded">
                                     <h2 class="h2 mb-3 text-center">Look out for this Cleppo!</h2>
 
                                     <div class="row justify-content-center my-4">
                                         <div class="col-10 col-sm-7">
-                                            <div class="card clepcolter border border-black shadow-sm">
+                                            <div class="card clepcolsec border border-black shadow-sm">
                                                 <img
                                                     loading="lazy"
                                                     class="card-img-top w-100 p-3"
@@ -194,14 +191,15 @@
 
                                     <p class="fw-bold text-center">Suit by Animagus Studios!</p>
                                     <p>
-                                        I'm pretty easy to find! I'll be running around the place causing a whole lot of chaos and trouble! Feel free to chuff at me!
+                                        I'm pretty easy to find! I'll be running around the place causing a whole lot of
+                                        chaos and trouble! Feel free to chuff at me!
                                     </p>
 
                                     <div class="row row-cols-1 row-cols-md-2 g-3 my-3">
                                         <div class="col">
-                                            <div class="card clepcolter border border-black h-100 shadow-sm">
+                                            <div class="card clepcolsec border border-black h-100 shadow-sm">
                                                 <div class="card-header border-black fw-bold">Do:</div>
-                                                <div class="card-body">
+                                                <div class="card-body clepcolour">
                                                     <ul class="mb-0">
                                                         <li>Say hi to me</li>
                                                         <li>Ask me for a hug</li>
@@ -212,9 +210,9 @@
                                             </div>
                                         </div>
                                         <div class="col">
-                                            <div class="card clepcolter border border-black h-100 shadow-sm">
+                                            <div class="card clepcolsec border border-black h-100 shadow-sm">
                                                 <div class="card-header border-black fw-bold">Do NOT:</div>
-                                                <div class="card-body">
+                                                <div class="card-body clepcolour">
                                                     <ul class="mb-0">
                                                         <li>Touch me without consent</li>
                                                         <li>Assume I can hear you</li>
@@ -225,8 +223,8 @@
                                         </div>
                                     </div>
 
-                                    <div class="card clepcolter border border-black shadow-sm mt-3">
-                                        <div class="card-body">
+                                    <div class="card clepcolsec border border-black shadow-sm mt-3">
+                                        <div class="card-body clepcolour">
                                             <p class="fw-bold mb-2">Please keep in mind that costume is NOT consent.</p>
                                             <p class="mb-0">
                                                 When wearing a fursuit, your vision and hearing will be VERY impaired.
@@ -241,8 +239,7 @@
                             </div>
                         </div>
 
-                        <hr class="my-3 border-black opacity-25" />
-                        <div class="text-center">
+                        <div class="text-center rounded clepcolour mt-3 p-2 mx-auto border-secondary shadow-sm w-50">
                             <strong
                                 ><a href="/" rel="noopener noreferrer" title="Return to home page"
                                     >Back to Clepsite!</a

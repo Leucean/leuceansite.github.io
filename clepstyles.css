@@ -10,9 +10,9 @@ body {
     --bs-body-font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", "Comic Neue", cursive, sans-serif;
 }
 
-
 .clepcolour {
     background-color: rgba(170, 130, 100, 0.75);
+    color: rgb(255, 255, 255);
 }
 
 .clepcolsec {
@@ -38,13 +38,15 @@ body {
 }
 .btn.bg-black:hover {
     background-color: rgba(110, 70, 40, 0.9) !important;
-  transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+    transition:
+        background-color 0.15s ease-in-out,
+        border-color 0.15s ease-in-out;
 }
 .clepcolour a,
 .clepcolsec a,
 .clepcolter a,
-.bg-black a{
-        color: rgba(200, 160, 200,255);
+.bg-black a {
+    color: rgba(200, 160, 200, 255);
     text-decoration-color: currentColor;
 }
 
