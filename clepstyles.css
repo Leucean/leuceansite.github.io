@@ -9,37 +9,50 @@ body {
 [data-bs-theme="dark"] {
     --bs-body-font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", "Comic Neue", cursive, sans-serif;
 }
-.ref-card {
-    --ref-bg: #aa8264;
-    --ref-header-bg: rgb(140, 100, 70);
-    --ref-text: #111;
-    --ref-link: #00008b;
-    background-color: var(--ref-bg);
-    color: var(--ref-text);
+
+
+.clepcolour {
+    background-color: rgba(170, 130, 100, 0.75);
 }
 
-.ref-card .accordion-item {
-    background-color: var(--ref-bg);
-    color: var(--ref-text);
-    border-color: rgba(0, 0, 0, 0.25);
+.clepcolsec {
+    background-color: rgba(140, 100, 70, 0.75);
+    color: rgb(0, 0, 0);
 }
 
-.ref-card .accordion-button {
-    background-color: var(--ref-header-bg);
-    color: var(--ref-text);
-    font-weight: 700;
-    box-shadow: none;
+.clepcolter {
+    background-color: rgba(110, 70, 40, 0.75);
+    color: rgb(255, 255, 255);
 }
 
-.ref-card .accordion-button:not(.collapsed) {
-    background-color: var(--ref-header-bg);
-    color: var(--ref-text);
+#galleryTabs .nav-link.active,
+#loreAccordion .accordion-button:not(.collapsed),
+#leuAccordion .accordion-button:not(.collapsed) {
+    --bs-nav-tabs-link-active-bg: rgba(110, 70, 40, 0.75);
+    --bs-nav-tabs-link-active-color: rgb(255, 255, 255);
+    --bs-nav-tabs-link-active-border-color: #000 #000 transparent;
+    --bs-accordion-active-bg: rgba(110, 70, 40, 0.75);
+    --bs-accordion-active-color: rgb(255, 255, 255);
+    background-color: rgba(110, 70, 40, 0.75);
+    color: rgb(255, 255, 255);
+}
+.btn.bg-black:hover {
+    background-color: rgba(110, 70, 40, 0.9) !important;
+  transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+}
+.clepcolour a,
+.clepcolsec a,
+.clepcolter a,
+.bg-black a{
+        color: rgba(200, 160, 200,255);
+    text-decoration-color: currentColor;
 }
 
-.ref-card .accordion-button::after {
+.clepcolour a:hover,
+.clepcolsec a:hover,
+.clepcolter a:hover {
+    opacity: 0.8;
+}
+[data-bs-theme="dark"] .accordion-button::after {
     filter: brightness(0);
-}
-
-.ref-card a {
-    color: var(--ref-link);
 }

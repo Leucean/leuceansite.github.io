@@ -1,0 +1,446 @@
+const GALLERY = [
+    {
+    //icons
+        title: "First Ever Commission!",
+        category: "icon",
+        year: "2023",
+        artist: "Ferwildir",
+        artisturl: "https://ferwildir.carrd.co/",
+        fullres: "/media/fullres/icons/leu-icon-ferwildir.png",
+        thumb: "/media/thumb/icons/leu-icon-ferwildir.webp",
+        blurb: "Featuring Leucean V1"
+    },
+    {
+        title: "Pan Pride!",
+        category: "icon",
+        year: "2023",
+        artist: "CTED",
+        artisturl: "",
+        fullres: "/media/fullres/icons/leu-icon-CTED.png",
+        thumb: "/media/thumb/icons/leu-icon-CTED.webp",
+        blurb: "Leucean wearing a pan pride bandana"
+    },
+    {
+        title: "Autumn Winds",
+        category: "icon",
+        year: "2023",
+        artist: "Mylafox",
+        artisturl: "https://mylafox.com/",
+        fullres: "/media/fullres/icons/leu-icon-mylafox-1.png",
+        thumb: "/media/thumb/icons/leu-icon-mylafox-1.webp",
+        blurb: "Leucean blepping and winking in Autumn."
+    },
+    {
+        title: "Meow",
+        category: "icon",
+        year: "2023",
+        artist: "Wao",
+        artisturl: "https://linktr.ee/waotezk",
+        fullres: "/media/fullres/icons/leu-icon-wao.png",
+        thumb: "/media/thumb/icons/leu-icon-wao.webp",
+        blurb: "Meow"
+    },
+    {
+        title: "Hi",
+        category: "icon",
+        year: "2024",
+        artist: "Leowolf",
+        artisturl: "https://linktr.ee/Le0_Wolf",
+        fullres: "/media/fullres/icons/leu-icon-leowolf-1.png",
+        thumb: "/media/thumb/icons/leu-icon-leowolf-1.webp",
+        blurb: "yeah"
+    },
+     {
+        title: "when the",
+        category: "icon",
+        year: "2024",
+        artist: "griifziilla",
+        artisturl: "https://linktr.ee/griiffziilla",
+        fullres: "/media/fullres/icons/leu-icon-griifziilla.png",
+        thumb: "/media/thumb/icons/leu-icon-griifziilla.webp",
+        blurb: "chuff"
+    },
+    {
+        title: "Pan/Demi Pride",
+        category: "icon",
+        year: "2024",
+        artist: "Leucean",
+        artisturl: "https://clep.gay",
+        fullres: "/media/fullres/icons/leu-icon-me-1.png",
+        thumb: "/media/thumb/icons/leu-icon-me-1.webp",
+        blurb: "Clep showin' off their colours!"
+    },
+    {
+        title: "bored.",
+        category: "icon",
+        year: "2024",
+        artist: "Leucean",
+        artisturl: "https://clep.gay",
+        fullres: "/media/fullres/icons/leu-icon-me-2.png",
+        thumb: "/media/thumb/icons/leu-icon-me-2.webp",
+        blurb: "bored."
+    },
+    {
+        title: "mood",
+        category: "icon",
+        year: "2024",
+        artist: "Oggyfox",
+        artisturl: "https://oggy123.eu/",
+        fullres: "/media/fullres/icons/leu-icon-oggyfox.png",
+        thumb: "/media/thumb/icons/leu-icon-oggyfox.webp",
+        blurb: "mood"
+    },
+    {
+        title: "Spring Blossoms",
+        category: "icon",
+        year: "2025",
+        artist: "Mylafox",
+        artisturl: "https://mylafox.com/",
+        fullres: "/media/fullres/icons/leu-icon-mylafox-2.png",
+        thumb: "/media/thumb/icons/leu-icon-mylafox-2.webp",
+        blurb: "Mylafox, 2025 - Frame 2"
+    },
+    {
+        title: "Blep",
+        category: "icon",
+        year: "2025",
+        artist: "Leowolf",
+        artisturl: "https://linktr.ee/Le0_Wolf",
+        fullres: "/media/fullres/icons/leu-icon-leowolf-2.png",
+        thumb: "/media/thumb/icons/leu-icon-leowolf-2.webp",
+        blurb: "Too damn cute!"
+    },
+    {
+        title: "Lesbiancore",
+        category: "icon",
+        year: "2026",
+        artist: "Zangerdanger",
+        artisturl: "https://zangerdanger.carrd.co/",
+        fullres: "/media/fullres/icons/leu-icon-zangerdanger.png",
+        thumb: "/media/thumb/icons/leu-icon-zangerdanger.webp",
+        blurb: "Leucean wearing a scarf and flannel"
+    },
+    // Fullbodies!
+    {
+        title: "And They Were Roommates, Part 1",
+        category: "fullres",
+        year: "2025",
+        artist: "Wahredpanda",
+        artisturl: "https://bsky.app/profile/wahredpanda89997.bsky.social",
+        fullres: "/media/fullres/pieces/leu-pieces-wahredpanda-1.png",
+        thumb: "/media/thumb/pieces/leu-pieces-wahredpanda-1.webp",
+        blurb: "Leucean and Pylon hiking at Oakville, Canada in Autumn."
+    },
+    {
+        title: "And They Were Roommates, Part 2!",
+        category: "fullres",
+        year: "2025",
+        artist: "Milkyclaws",
+        artisturl: "https://x.com/milkyclaws",
+        fullres: "/media/fullres/pieces/leu-pieces-milkyclaws.png",
+        thumb: "/media/thumb/pieces/leu-pieces-milkyclaws.webp",
+        blurb: "Oh my god... they were roommates"
+    },
+    {
+        title: "And They Were Roommates, Part 3!",
+        category: "fullres",
+        year: "2026",
+        artist: "Wahredpanda",
+        artisturl: "https://bsky.app/profile/wahredpanda89997.bsky.social",
+        fullres: "/media/fullres/pieces/leu-pieces-wahredpanda-2.png",
+        thumb: "/media/thumb/pieces/leu-pieces-wahredpanda-2.webp",
+        blurb: "Oh my god... they were DEFINITELY roommates"
+    },
+    {
+        title: "And They Were Roommates, Part 4!",
+        category: "fullres",
+        year: "2026",
+        artist: "Azure",
+        artisturl: "https://awfulfeline.com/",
+        fullres: "/media/fullres/pieces/leu-pieces-azure.png",
+        thumb: "/media/thumb/pieces/leu-pieces-azure.webp",
+        blurb: "Oh my god... they were roommates"
+    },
+    {
+        title: "Wakerang",
+        category: "fullres",
+        year: "2025",
+        artist: "Wahredpanda",
+        artisturl: "https://bsky.app/profile/wahredpanda89997.bsky.social",
+        fullres: "/media/fullres/pieces/leu-pieces-wahredpanda-3.png",
+        thumb: "/media/thumb/pieces/leu-pieces-wahredpanda-3.webp",
+        blurb: "Dansan, Leucean, and Pylon sailing on a catamaran, the Wakerang Tertoroa."
+    },
+    {
+        title: "Boba...",
+        category: "fullres",
+        year: "2024",
+        artist: "Tomiwoof",
+        artisturl: "https://x.com/tomiwoof",
+        fullres: "/media/fullres/pieces/leu-pieces-tomiwoof.png",
+        thumb: "/media/thumb/pieces/leu-pieces-tomiwoof.webp",
+        blurb: "What is the charge, enjoying a meal? A succulent, boba tea?"
+    },
+    {
+        title: "Hiking",
+        category: "fullres",
+        year: "2025",
+        artist: "Giyan",
+        artisturl: "https://bsky.app/profile/giyan.bsky.social",
+        fullres: "/media/fullres/pieces/leu-pieces-giyan.png",
+        thumb: "/media/thumb/pieces/leu-pieces-giyan.webp",
+        blurb: "Leucean hiking next to a lake with mountains in the background."
+    },
+    {
+        title: "The Clep",
+        category: "fullres",
+        year: "2026",
+        artist: "Leowolf",
+        artisturl: "https://linktr.ee/Le0_Wolf",
+        fullres: "/media/fullres/pieces/leu-pieces-leowolf.png",
+        thumb: "/media/thumb/pieces/leu-pieces-leowolf.webp",
+        blurb: "Leucean posing cutely!"
+    },
+    {
+        title: "Keris",
+        category: "fullres",
+        year: "2026",
+        artist: "Chilliad",
+        artisturl: "https://chilliad.straw.page/",
+        fullres: "/media/fullres/pieces/leu-pieces-chilliad.png",
+        thumb: "/media/thumb/pieces/leu-pieces-chilliad.webp",
+        blurb: "Leucean holding a keris and looking menacing"
+    },
+    {
+        title: "Butterfly",
+        category: "fullres",
+        year: "2024",
+        artist: "Tyrartist",
+        artisturl: "https://x.com/tyrartist",
+        fullres: "/media/fullres/pieces/leu-pieces-tyrartist.png",
+        thumb: "/media/thumb/pieces/leu-pieces-tyrartist.webp",
+        blurb: "Leucean standing with a butterfly on their finger"
+    },
+    {
+        title: "Clep",
+        category: "fullres",
+        year: "2024",
+        artist: "Polyderg",
+        artisturl: "https://linktr.ee/polyderg",
+        fullres: "/media/fullres/pieces/leu-pieces-poly.png",
+        thumb: "/media/thumb/pieces/leu-pieces-poly.webp",
+        blurb: "Gift art from Poly"
+    },
+// NSFW
+    {
+        title: "Presenting",
+        category: "NSFW",
+        year: "2024",
+        artist: "Tonosan",
+        artisturl: "https://www.furaffinity.net/user/tonosan/",
+        fullres: "/nsfw/fullres/leu-solo-tonosan.png",
+        thumb: "/nsfw/thumb/leu-solo-tonosan.webp",
+        blurb: "Clep ass"
+    },
+    {
+        title: "Poolside",
+        category: "NSFW",
+        year: "2024",
+        artist: "Kolemus",
+        artisturl: "https://x.com/koooolemus",
+        fullres: "/nsfw/fullres/leu-py-kolemus-1.png",
+        thumb: "/nsfw/thumb/leu-py-kolemus-1.webp",
+        blurb: "Mmmm boba"
+    },
+
+    {
+        title: "Blowie",
+        category: "NSFW",
+        year: "2024",
+        artist: "Tyrartist",
+        artisturl: "https://x.com/tyrartist",
+        fullres: "/nsfw/fullres/leu-cleric-tyrartist.png",
+        thumb: "/nsfw/thumb/leu-cleric-tyrartist.webp",
+        blurb: "Gotta give your bottoms a treat some time eh? Featuring Cleric"
+    },
+    {
+        title: "Clep + Snep =",
+        category: "NSFW",
+        year: "2024",
+        artist: "Tyrartist",
+        artisturl: "https://x.com/tyrartist",
+        fullres: "/nsfw/fullres/leu-kath-tyrartist.png",
+        thumb: "/nsfw/thumb/leu-kath-tyrartist.webp",
+        blurb: "Something about the Singapore heat makes leopards go in heat. Featuring Smores"
+    },
+    {
+        title: "Pinup",
+        category: "NSFW",
+        year: "2024",
+        artist: "Tyrartist",
+        artisturl: "https://x.com/tyrartist",
+        fullres: "/nsfw/fullres/leu-solo-tyrartist-1.png",
+        thumb: "/nsfw/thumb/leu-solo-tyrartist-1.webp",
+        blurb: "Draw me like one of your French Cleps."
+    },
+    {
+        title: "Pinup (Sheath Alt)",
+        category: "NSFW",
+        year: "2024",
+        artist: "Tyrartist",
+        artisturl: "https://x.com/tyrartist",
+        fullres: "/nsfw/fullres/leu-solo-tyrartist-2.png",
+        thumb: "/nsfw/thumb/leu-solo-tyrartist-1.webp",
+        blurb: "Draw me like one of your French Cleps."
+    },
+    {
+        title: "Pinup (Hard Alt)",
+        category: "NSFW",
+        year: "2024",
+        artist: "Tyrartist",
+        artisturl: "https://x.com/tyrartist",
+        fullres: "/nsfw/fullres/leu-solo-tyrartist-3.png",
+        thumb: "/nsfw/thumb/leu-solo-tyrartist-1.webp",
+        blurb: "Draw me like one of your French Cleps."
+    },
+    {
+        title: "Rarities",
+        category: "NSFW",
+        year: "2025",
+        artist: "Tyrartist",
+        artisturl: "https://x.com/tyrartist",
+        fullres: "/nsfw/fullres/leu-pylon-tyrartist.png",
+        thumb: "/nsfw/thumb/leu-pylon-tyrartist.webp",
+        blurb: "Leucean bottoming?! The HORROR! Featuring Pylon (Coyote)"
+    },
+    {
+        title: "Magical",
+        category: "NSFW",
+        year: "2025",
+        artist: "Griiffziilla",
+        artisturl: "https://linktr.ee/griiffziilla",
+        fullres: "/nsfw/fullres/leu-khyber-griiffziilla.png",
+        thumb: "/nsfw/thumb/leu-khyber-griiffziilla.webp",
+        blurb: "Wands are pretty damn amazing, don't ya think? Featuring Khyber"
+    },
+    {
+        title: "Clep + Snep =",
+        category: "NSFW",
+        year: "2025",
+        artist: "Strayserval",
+        artisturl: "https://strayserval.carrd.co/",
+        fullres: "/nsfw/fullres/leu-dansan-strayserval-1.png",
+        thumb: "/nsfw/thumb/leu-dan-strayserval-1.webp",
+        blurb: "When cleps and sneps get together, this is what happens. Featuring Dansan."
+    },
+    {
+        title: "Clep + Snep = (Cum Alt)",
+        category: "NSFW",
+        year: "2025",
+        artist: "Strayserval",
+        artisturl: "https://strayserval.carrd.co/",
+        fullres: "/nsfw/fullres/leu-dansan-strayserval-2.png",
+        thumb: "/nsfw/thumb/leu-dan-strayserval-2.webp",
+        blurb: "When cleps and sneps get together, this is what happens. Featuring Dansan."
+    },
+    {
+        title: "Clep + Lynx =",
+        category: "NSFW",
+        year: "2025",
+        artist: "Milkyclaws",
+        artisturl: "https://x.com/milkyclaws",
+        fullres: "/nsfw/fullres/leu-pylon-milkyclaws.png",
+        thumb: "/nsfw/thumb/leu-pylon-milkyclaws.webp",
+        blurb: "Looming. Featuring Pylon"
+    },
+    {
+        title: "Clep + Lynx = Part 2",
+        category: "NSFW",
+        year: "2025",
+        artist: "Strayserval",
+        artisturl: "https://strayserval.carrd.co/",
+        fullres: "/nsfw/fullres/leu-aspen-strayserval.png",
+        thumb: "/nsfw/thumb/leu-aspen-strayserval.webp",
+        blurb: "When cleps and lynxes get together, this is usually what happens. Featuring Aspen"
+    },
+    {
+        title: "Presenting the Goods",
+        category: "NSFW",
+        year: "2026",
+        artist: "Juiceps",
+        artisturl: "https://juiceps.art/",
+        fullres: "/nsfw/fullres/leu-solo-juiceps-1.png",
+        thumb: "/nsfw/thumb/leu-solo-juiceps-1.webp",
+        blurb: "Heard you like undies"
+    },
+    {
+        title: "Presenting the Goods (Sheath Alt)",
+        category: "NSFW",
+        year: "2026",
+        artist: "Juiceps",
+        artisturl: "https://juiceps.art/",
+        fullres: "/nsfw/fullres/leu-solo-juiceps-2.png",
+        thumb: "/nsfw/thumb/leu-solo-juiceps-2.webp",
+        blurb: "Heard you like sheath"
+    },
+    {
+        title: "Presenting the Goods (Hard Alt)",
+        category: "NSFW",
+        year: "2026",
+        artist: "Juiceps",
+        artisturl: "https://juiceps.art/",
+        fullres: "/nsfw/fullres/leu-solo-juiceps-3.png",
+        thumb: "/nsfw/thumb/leu-solo-juiceps-3.webp",
+        blurb: "Heard you like clep cock"
+    },
+    {
+        title: "Bubble Tea",
+        category: "NSFW",
+        year: "2026",
+        artist: "Hemuchang",
+        artisturl: "https://hemuchang.art/",
+        fullres: "/nsfw/fullres/leu-pylon-hemuchang.png",
+        thumb: "/nsfw/thumb/leu-pylon-hemuchang.webp",
+        blurb: "Bubble tea mm. Featuring Pylon"
+    },
+    {
+        title: "Foxes perpetuating stereotypes",
+        category: "NSFW",
+        year: "2026",
+        artist: "Strayserval",
+        artisturl: "https://strayserval.carrd.co/",
+        fullres: "/nsfw/fullres/leu-mox-strayserval.png",
+        thumb: "/nsfw/thumb/leu-mox-strayserval.webp",
+        blurb: "Featuring Mox"
+    },
+    {
+        title: "69",
+        category: "NSFW",
+        year: "2026",
+        artist: "Fight",
+        artisturl: "https://www.furaffinity.net/user/fight/",
+        fullres: "/nsfw/fullres/leu-ice-fight-1.png",
+        thumb: "/nsfw/thumb/leu-ice-fight-1.webp",
+        blurb: "Clep x Snep = , featuring Ice"
+    },
+    {
+        title: "69 (Cum Alt)",
+        category: "NSFW",
+        year: "2026",
+        artist: "Fight",
+        artisturl: "https://www.furaffinity.net/user/fight/",
+        fullres: "/nsfw/fullres/leu-ice-fight-2.png",
+        thumb: "/nsfw/thumb/leu-ice-fight-2.webp",
+        blurb: "Clep x Snep = , featuring Ice"
+    },
+    {
+        title: "Dominatrix",
+        category: "NSFW",
+        year: "2026",
+        artist: "Waynlag",
+        artisturl: "https://x.com/WayNLaG",
+        fullres: "/nsfw/fullres/leu-tundra-waynlag.jpg",
+        thumb: "/nsfw/thumb/leu-tundra-waynlag.webp",
+        blurb: "Yep! Featuring Tundra"
+    }
+];
